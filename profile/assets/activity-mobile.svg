@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 740" width="680" height="740" role="img" aria-labelledby="title desc" lang="en">
+<title id="title">Studio activity. Dec 1–28, 2026. 14 commits on 5 days across 5 repositories.</title>
+<desc id="desc">Source files across all 9 repositories on December 28, 2026. Each dot represents one file. 28 Swift, 20 JavaScript, 13 TypeScript, 5 CSS, 5 HTML, 2 Python, 2 SQL, 1 Shell.</desc>
+<style>
+  text { font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; fill: #151320; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .paper { fill: #faf9fe; stroke: #e4def3; stroke-width: 2; }
+  .rule { stroke: #ded6f1; stroke-width: 2; }
+  .title { font-size: 37px; font-weight: 700; letter-spacing: -1.4px; }
+  .date { font-size: 29px; fill: #564a75; font-weight: 500; }
+  .number { font-size: 70px; font-weight: 700; letter-spacing: -3px; fill: #7040e8; }
+  .unit { font-size: 29px; font-weight: 600; letter-spacing: -.9px; }
+  .language { font-size: 30px; font-weight: 500; letter-spacing: -.7px; }
+  .count { font-size: 30px; font-weight: 700; }
+  .dots { fill:none; stroke: #7040e8; stroke-width: 9.3; stroke-dasharray: .01 12.99; stroke-linecap: round; }
+  @media (prefers-color-scheme: dark) {
+    .paper { fill: #171422; stroke: #382e53; }
+    .rule { stroke: #3d3359; }
+    text { fill: #faf9ff; }
+    .date { fill: #d0c3f7; }
+    .number { fill: #b9a6ff; }
+    .dots { stroke: #b9a6ff; }
+  }
+</style>
+<rect class="paper" x="1" y="1" width="678" height="738" rx="23"/>
+<text class="title" x="32" y="61">Studio activity</text>
+<text class="date" x="648" y="60" text-anchor="end">Dec 1–28, 2026</text>
+<path class="rule" d="M216 90v116M448 90v116M32 235H648"/>
+<text class="number" x="113" y="151" text-anchor="middle">14</text>
+<text class="unit" x="113" y="194" text-anchor="middle">commits</text>
+<text class="number" x="332" y="151" text-anchor="middle">5</text>
+<text class="unit" x="332" y="194" text-anchor="middle">active days</text>
+<text class="number" x="562" y="151" text-anchor="middle">5</text>
+<text class="unit" x="562" y="194" text-anchor="middle">active repos</text>
+<text class="title" x="32" y="291">Source files by language</text>
+<text class="date" x="32" y="334">76 files across 9 repositories</text>
+<g id="source-files">
+<text class="language" x="32" y="388">Swift</text>
+<path class="dots" d="M218 378h352"/>
+<text class="count" x="648" y="388" text-anchor="end">28</text>
+<text class="language" x="32" y="433">JavaScript</text>
+<path class="dots" d="M218 423h248"/>
+<text class="count" x="648" y="433" text-anchor="end">20</text>
+<text class="language" x="32" y="478">TypeScript</text>
+<path class="dots" d="M218 468h157"/>
+<text class="count" x="648" y="478" text-anchor="end">13</text>
+<text class="language" x="32" y="523">CSS</text>
+<path class="dots" d="M218 513h53"/>
+<text class="count" x="648" y="523" text-anchor="end">5</text>
+<text class="language" x="32" y="568">HTML</text>
+<path class="dots" d="M218 558h53"/>
+<text class="count" x="648" y="568" text-anchor="end">5</text>
+<text class="language" x="32" y="613">Python</text>
+<path class="dots" d="M218 603h14"/>
+<text class="count" x="648" y="613" text-anchor="end">2</text>
+<text class="language" x="32" y="658">SQL</text>
+<path class="dots" d="M218 648h14"/>
+<text class="count" x="648" y="658" text-anchor="end">2</text>
+<text class="language" x="32" y="703">Shell</text>
+<path class="dots" d="M218 693h1"/>
+<text class="count" x="648" y="703" text-anchor="end">1</text>
+</g>
+</svg>
